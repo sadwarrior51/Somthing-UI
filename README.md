@@ -1,6 +1,6 @@
 Nothing OS 5.0 style Translucent widgets for desktop using Rainmeter 
 
-Alpha release - https://github.com/sadwarrior51/Somthing-UI/releases/tag/V.aplha
+Version 1.2 release - https://github.com/sadwarrior51/Somthing-UI/releases/tag/v1.2
 
 Before installing the skin install the latest version of Rainmeter (5.0.0 or higher)
 Link - https://www.rainmeter.net/
